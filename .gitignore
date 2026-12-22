@@ -1,0 +1,55 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+ENV/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Distribuição / build
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Bancos de dados locais e dados gerados
+*.sqlite
+*.sqlite3
+*.db
+*.pgdata
+pgdata/
+data/
+chroma_db/
+faiss_index/
+
+# Logs e temporários
+*.log
+*.tmp
+*.bak
+.cache/
+
+# Editores e sistema operacional
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
